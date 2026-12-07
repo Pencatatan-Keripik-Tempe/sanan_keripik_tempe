@@ -10,7 +10,7 @@ const FILE_DATA = path.join(__dirname, "..", "data.json");
 const DIST = path.join(__dirname, "..", "dist", "client");
 const PORT = Number(process.env.PORT) || 3001;
 
-// ---------- Penyimpanan ----------
+
 function muat(): Data {
   try {
     // Gabung dengan data awal agar data.json lama (tanpa riwayatStok) tetap terbaca
